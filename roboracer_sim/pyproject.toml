@@ -1,0 +1,116 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "roboracer-sim"
+version = "0.2.0"
+description = "Accelerated MuJoCo racing environments, 3-D tracks, and rollout replay"
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+authors = [{name = "Hongrui Zheng"}]
+dependencies = [
+    "chex>=0.1.91",
+    "flax==0.12.9",
+    "jax==0.11.1",
+    "mujoco==3.12.0",
+    "mujoco-mjx==3.12.0",
+    "numpy>=2.1",
+    "pillow>=11.0",
+    # The browser viewer is how every live mode is driven, so it is always installed.
+    "fastapi==0.116.1",
+    "uvicorn[standard]==0.35.0",
+]
+
+[project.optional-dependencies]
+cuda = [
+    "jax[cuda13]==0.11.1; platform_system == 'Linux'",
+    "mujoco-warp==3.12.0; platform_system == 'Linux'",
+    "warp-lang==1.16.0; platform_system == 'Linux'",
+]
+training = [
+    "distrax>=0.1.7",
+    "optax==0.2.6",
+]
+# Kept so `--extra viewer` in older instructions still works; it is now in the core install.
+viewer = []
+wandb = ["wandb[media]>=0.25"]
+notebook = [
+    "ipykernel>=7.0",
+    "ipympl>=0.10",
+    "ipywidgets>=8.1",
+    "mediapy>=1.2",
+]
+dev = [
+    "build>=1.3",
+    "httpx==0.28.1",
+    "pytest>=8.4",
+    "pytest-cov>=7.0",
+    "ruff>=0.12",
+]
+splat = [
+    "usd-core>=25.5",
+]
+
+# `uv sync` / `uv run` in a clone install the training and test tools too, so one
+# command sets up everything. pip users choose extras: pip install -e ".[training,dev]".
+[dependency-groups]
+default = ["roboracer-sim[training,dev]"]
+
+[tool.uv]
+default-groups = ["default"]
+# flax depends on orbax-checkpoint, which depends on uvloop, and uvloop does not build on
+# Windows. Nothing here imports orbax (checkpoints use flax.serialization), so skip
+# uvloop on Windows; Linux and macOS keep it.
+override-dependencies = ["uvloop; sys_platform != 'win32'"]
+
+[project.scripts]
+roboracer-viewer = "roboracer_sim.replay.server:main"
+roboracer-add-map = "roboracer_sim.tracks.obj_import:main"
+roboracer-teleop = "roboracer_sim.replay.teleop:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/roboracer_sim"]
+
+[tool.hatch.build]
+exclude = [
+    # The authored TypeScript project is a source-tree build input. Wheels ship
+    # only its self-contained, hashed `replay/static` production output.
+    "src/roboracer_sim/replay/frontend/**",
+]
+include = [
+    "src/roboracer_sim/**/*.py",
+    "src/roboracer_sim/**/*.xml",
+    "src/roboracer_sim/**/*.stl",
+    "src/roboracer_sim/**/*.png",
+    "src/roboracer_sim/**/*.jpg",
+    "src/roboracer_sim/**/*.npy",
+    "src/roboracer_sim/**/*.toml",
+    "src/roboracer_sim/**/*.json",
+    "src/roboracer_sim/**/*.glb",
+    "src/roboracer_sim/**/*.js",
+    "src/roboracer_sim/**/*.css",
+    "src/roboracer_sim/**/*.html",
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+filterwarnings = [
+    # MuJoCo 3.12 MJX's hfield collision replaces infinity with float64 max,
+    # which JAX warns about while tracing a float32 branch; primals remain finite.
+    "ignore:overflow encountered in cast:RuntimeWarning:jax\\._src\\.abstract_arrays",
+]
+markers = [
+    "gpu: requires an NVIDIA GPU and CUDA 13",
+    "slow: longer benchmark or learning-curve sanity test",
+]
+
+[tool.ruff]
+line-length = 96
+target-version = "py313"
+extend-exclude = ["src/roboracer_sim/scripts/*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

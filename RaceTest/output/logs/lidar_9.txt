@@ -1,0 +1,10 @@
+   20 s  lap 0.53  error now 0.279 m  loops 0  (58 s)
+   40 s  lap 1.07  error now 0.095 m  loops 3  (63 s)
+   60 s  lap 1.55  error now 0.052 m  loops 18  (69 s)
+   80 s  lap 2.13  error now 0.010 m  loops 34  (75 s)
+  100 s  lap 2.61  error now 0.042 m  loops 49  (81 s)
+  120 s  lap 3.19  error now 0.040 m  loops 65  (87 s)
+  140 s  lap 3.64  error now 0.075 m  loops 80  (93 s)
+  160 s  lap 4.23  error now 0.047 m  loops 95  (100 s)
+  180 s  lap 4.68  error now 0.214 m  loops 110  (106 s)
+race_track_lidar_3ms_n10_s9: finished after 5.00 laps, 189.3 s, error mean 0.120 max 1.174 m, loops 118, lost 0 scans, SLAM 4 ms median 53 max, wall 110 s

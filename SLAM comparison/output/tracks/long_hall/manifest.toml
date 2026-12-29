@@ -1,0 +1,144 @@
+schema_version = 1
+id = "long_hall"
+version = "1.0.0"
+display_name = "Long hall"
+description = ""
+license = ""
+tags = ["imported", "real_world", "flat", "scanned", "custom"]
+
+[coordinate]
+handedness = "right"
+up_axis = "+z"
+forward_axis = "+x"
+quaternion_order = "wxyz"
+grid_origin = "lower_left"
+row_axis = "+y"
+column_axis = "+x"
+length_unit = "m"
+
+[bounds]
+x = [-1.3717, 37.3883]
+y = [-1.4, 4.6]
+z = [0.0, 0.30000001192092896]
+
+[grid]
+shape = [151, 970]
+
+[generator]
+kind = "assets"
+browser_grid_stride = 2
+
+[assets]
+heightfield = "heightfield.npy"
+albedo = "albedo.npy"
+surface_labels = "surface_labels.npy"
+reference_line = "reference_line.npz"
+
+[start_gate]
+name = "start_finish"
+reference_fraction = 0.0
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_1"
+reference_fraction = 0.111111
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_2"
+reference_fraction = 0.222222
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_3"
+reference_fraction = 0.333333
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_4"
+reference_fraction = 0.444444
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_5"
+reference_fraction = 0.555556
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_6"
+reference_fraction = 0.666667
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_7"
+reference_fraction = 0.777778
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_8"
+reference_fraction = 0.888889
+half_width = 1.1
+half_height = 1.0
+
+[[spawns]]
+name = "grid"
+reference_fraction = 0.013248
+clearance = 0.12
+
+[[surfaces]]
+id = 0
+name = "track"
+traction_scale = 1.0
+rolling_resistance = 0.015
+off_track = false
+color_rgb = [230, 196, 64]
+
+[[surfaces]]
+id = 1
+name = "ground"
+traction_scale = 0.95
+rolling_resistance = 0.02
+off_track = true
+color_rgb = [150, 150, 155]
+
+[[surfaces]]
+id = 2
+name = "steep_ground"
+traction_scale = 0.9
+rolling_resistance = 0.02
+off_track = true
+color_rgb = [205, 90, 60]
+
+[[surfaces]]
+id = 3
+name = "grass"
+traction_scale = 0.4
+rolling_resistance = 0.12
+off_track = true
+color_rgb = [70, 130, 60]
+
+[[surfaces]]
+id = 4
+name = "unscanned"
+traction_scale = 0.5
+rolling_resistance = 0.1
+off_track = true
+color_rgb = [40, 40, 48]
+
+[browser]
+albedo_texture = "albedo.png"
+
+[hashes]
+"albedo" = "c5c00b53230c7bef2742b9f794afa786e4d456f255fa31465c10752e5bf892d8"
+"browser.albedo_texture" = "8f4d33bf09eddc7e14bd65a7cb93d181ca5cb9bc6765d9b59fc9036704f90c20"
+"heightfield" = "b6988703d4b9f0dfa785d5a6fc941414064acdb99526ef5edbd330cfe93af71f"
+"reference_line" = "285ac54a32d16dd8078271dd6f0f9c8e2e369a70caaa28070e50ff39d20b9a4e"
+"surface_labels" = "986a8f0dfd2b76fadf8d93adead050e63aa711198954a26615bbe8628bc7c2eb"

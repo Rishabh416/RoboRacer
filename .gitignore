@@ -1,0 +1,33 @@
+# Python environments and caches: "uv sync" / "uv run" makes them again
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Official AutoDRIVE simulator builds (about 200 MB per download), linked from
+# https://autodrive-ecosystem.github.io/competitions/ . Download the ICRA 2026 and
+# IROS 2026 Windows builds and unzip them to "autodrive slam/simulators/icra" and ".../iros",
+# and the same in "autodrive slam RL".
+/autodrive slam/simulators/*
+!/autodrive slam/simulators/SHA256SUMS
+/autodrive slam RL/simulators/*
+!/autodrive slam RL/simulators/SHA256SUMS
+
+# Track meshes (40 to 92 MB each). To make them again:
+#   uv run --project roboracer_sim python CustomMaps/generate_map.py
+#   (also generate_race_map.py, generate_fast_map.py, generate_twisty_map.py)
+#   uv run --project roboracer_sim python "SLAM comparison/layouts.py"
+/CustomMaps/**/*.obj
+/SLAM comparison/tracks/*.obj
+
+# Raw recordings of every run (about 3 GB). The race scripts write them.
+/FastLaps/output/runs/
+/RaceTest/output/runs/
+/SLAM comparison/output/runs/
+*.pkl
+
+# Over GitHub's 100 MB limit; red_bull_ring_vision_slam_small.mp4 is the same video, compressed
+/FastLaps/output/red_bull_ring_vision_slam.mp4
+
+/autodrive slam/hub_*.log

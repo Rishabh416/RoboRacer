@@ -1,0 +1,10 @@
+   20 s  lap 0.53  error now 0.120 m  loops 0  (130 s)
+   40 s  lap 1.08  error now 0.019 m  loops 3  (326 s)
+   60 s  lap 1.56  error now 0.009 m  loops 18  (388 s)
+   80 s  lap 2.14  error now 0.017 m  loops 34  (417 s)
+  100 s  lap 2.62  error now 0.031 m  loops 49  (444 s)
+  120 s  lap 3.20  error now 0.006 m  loops 65  (479 s)
+  140 s  lap 3.65  error now 0.034 m  loops 79  (516 s)
+  160 s  lap 4.23  error now 0.010 m  loops 95  (710 s)
+  180 s  lap 4.69  error now 0.024 m  loops 110  (827 s)
+race_track_vision_3ms_n10_s3: finished after 5.00 laps, 189.0 s, error mean 0.037 max 0.260 m, loops 118, lost 0 scans, SLAM 18 ms median 698 max, wall 847 s

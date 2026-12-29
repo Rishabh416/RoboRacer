@@ -1,0 +1,144 @@
+schema_version = 1
+id = "big_ring"
+version = "1.0.0"
+display_name = "Big ring"
+description = ""
+license = ""
+tags = ["imported", "real_world", "flat", "scanned", "custom"]
+
+[coordinate]
+handedness = "right"
+up_axis = "+z"
+forward_axis = "+x"
+quaternion_order = "wxyz"
+grid_origin = "lower_left"
+row_axis = "+y"
+column_axis = "+x"
+length_unit = "m"
+
+[bounds]
+x = [-1.3917, 13.4083]
+y = [-1.3996, 13.400400000000001]
+z = [0.0, 0.30000001192092896]
+
+[grid]
+shape = [371, 371]
+
+[generator]
+kind = "assets"
+browser_grid_stride = 2
+
+[assets]
+heightfield = "heightfield.npy"
+albedo = "albedo.npy"
+surface_labels = "surface_labels.npy"
+reference_line = "reference_line.npz"
+
+[start_gate]
+name = "start_finish"
+reference_fraction = 0.0
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_1"
+reference_fraction = 0.111111
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_2"
+reference_fraction = 0.222222
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_3"
+reference_fraction = 0.333333
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_4"
+reference_fraction = 0.444444
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_5"
+reference_fraction = 0.555556
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_6"
+reference_fraction = 0.666667
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_7"
+reference_fraction = 0.777778
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_8"
+reference_fraction = 0.888889
+half_width = 1.1
+half_height = 1.0
+
+[[spawns]]
+name = "grid"
+reference_fraction = 0.02
+clearance = 0.12
+
+[[surfaces]]
+id = 0
+name = "track"
+traction_scale = 1.0
+rolling_resistance = 0.015
+off_track = false
+color_rgb = [230, 196, 64]
+
+[[surfaces]]
+id = 1
+name = "ground"
+traction_scale = 0.95
+rolling_resistance = 0.02
+off_track = true
+color_rgb = [150, 150, 155]
+
+[[surfaces]]
+id = 2
+name = "steep_ground"
+traction_scale = 0.9
+rolling_resistance = 0.02
+off_track = true
+color_rgb = [205, 90, 60]
+
+[[surfaces]]
+id = 3
+name = "grass"
+traction_scale = 0.4
+rolling_resistance = 0.12
+off_track = true
+color_rgb = [70, 130, 60]
+
+[[surfaces]]
+id = 4
+name = "unscanned"
+traction_scale = 0.5
+rolling_resistance = 0.1
+off_track = true
+color_rgb = [40, 40, 48]
+
+[browser]
+albedo_texture = "albedo.png"
+
+[hashes]
+"albedo" = "0b3e3c06aba3dffe091ddab11150b2690e7d7486693baefb02cf24c77b34c2b3"
+"browser.albedo_texture" = "5ed2d00cb7d914b4fd29b5629265afe04aae16c337524375e8b8f672b16f6d13"
+"heightfield" = "e413f43f14796bd3c3956c7c992e5beb5b18561f70639efa43741db5ce661d38"
+"reference_line" = "98da622f215335746daf5462823dffd584e00a1a8c7add336d0b95c8d5bac2e0"
+"surface_labels" = "3569ac06d5447cd75e11285328bd9467f4320f5281d1bb1b09c924155a24df17"

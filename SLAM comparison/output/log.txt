@@ -1,0 +1,355 @@
+long_hall_lidar_s1: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 8.60 max 17.16 m, 13 ms; wall 24 s
+long_hall_stock_s1: STOPPED (code 1) at lap 0.22, 6 s; stock error mean 6.02 max 7.60 m, 19 ms; wall 26 s
+long_hall_vision_s1: STOPPED (code 1) at lap 0.23, 7 s; vision error mean 0.57 max 0.90 m, 29 ms; wall 50 s
+long_hall_fusion_s1: STOPPED (code 1) at lap 0.74, 23 s; fusion error mean 0.46 max 0.94 m, 24 ms; wall 78 s
+big_ring_lidar_s1: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 3.09 max 4.21 m, 17 ms; wall 23 s
+big_ring_stock_s1: STOPPED (code 1) at lap 1.31, 20 s; stock error mean 4.00 max 11.67 m, 30 ms; wall 52 s
+big_ring_fusion_s1: finished at lap 3.00, 48 s; fusion error mean 0.09 max 0.25 m, 25 ms; wall 144 s
+big_ring_vision_s1: finished at lap 3.00, 48 s; vision error mean 0.08 max 0.39 m, 14 ms; wall 122 s
+copycat_switchbacks_lidar_s1: STOPPED (code 1) at lap 1.78, 69 s; lidar error mean 0.15 max 1.12 m, 3 ms; wall 19 s
+long_hall_same_s1: finished at lap 3.00, 89 s; lidar error mean 11.58 max 16.72 m, 4 ms; fusion error mean 0.56 max 1.40 m, 19 ms; vision error mean 0.79 max 1.94 m, 12 ms; wall 242 s
+big_ring_same_s1: finished at lap 3.00, 48 s; lidar error mean 3.21 max 3.51 m, 3 ms; fusion error mean 0.09 max 0.19 m, 12 ms; vision error mean 0.15 max 0.41 m, 7 ms; wall 98 s
+copycat_switchbacks_stock_s1: finished at lap 3.00, 113 s; stock error mean 0.06 max 1.11 m, 19 ms; wall 140 s
+copycat_switchbacks_fusion_s1: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.12 m, 22 ms; wall 270 s
+copycat_switchbacks_vision_s1: finished at lap 3.00, 113 s; vision error mean 0.17 max 0.45 m, 14 ms; wall 257 s
+snake_lidar_s1: finished at lap 3.00, 117 s; lidar error mean 0.03 max 0.13 m, 4 ms; wall 31 s
+snake_stock_s1: finished at lap 3.00, 118 s; stock error mean 0.11 max 0.55 m, 4 ms; wall 32 s
+copycat_switchbacks_same_s1: finished at lap 3.00, 113 s; lidar error mean 0.24 max 1.13 m, 4 ms; fusion error mean 0.02 max 0.10 m, 11 ms; vision error mean 0.22 max 0.64 m, 7 ms; wall 251 s
+four_leaf_clover_lidar_s1: STOPPED (code 1) at lap 0.17, 7 s; lidar error mean 0.45 max 0.78 m, 4 ms; wall 6 s
+snake_fusion_s1: finished at lap 3.00, 118 s; fusion error mean 0.05 max 0.31 m, 10 ms; wall 169 s
+snake_vision_s1: finished at lap 3.00, 117 s; vision error mean 0.20 max 0.57 m, 7 ms; wall 160 s
+four_leaf_clover_stock_s1: STOPPED (code 1) at lap 0.34, 12 s; stock error mean 2.23 max 5.55 m, 6 ms; wall 11 s
+four_leaf_clover_fusion_s1: STOPPED (code 2) at lap 1.15, 42 s; fusion error mean 0.33 max 0.84 m, 15 ms; wall 89 s
+four_leaf_clover_vision_s1: STOPPED (code 1) at lap 0.62, 23 s; vision error mean 0.29 max 0.64 m, 10 ms; wall 62 s
+long_hall_lidar_s2: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 8.46 max 17.50 m, 5 ms; wall 12 s
+long_hall_vision_s2: STOPPED (code 1) at lap 0.23, 7 s; vision error mean 0.79 max 1.31 m, 7 ms; wall 12 s
+snake_same_s1: finished at lap 3.00, 117 s; lidar error mean 0.07 max 0.30 m, 4 ms; fusion error mean 0.07 max 0.24 m, 11 ms; vision error mean 0.19 max 0.86 m, 7 ms; wall 238 s
+long_hall_stock_s2: STOPPED (code 1) at lap 0.22, 6 s; stock error mean 4.76 max 5.94 m, 4 ms; wall 5 s
+long_hall_fusion_s2: STOPPED (code 1) at lap 1.24, 37 s; fusion error mean 0.53 max 1.30 m, 11 ms; wall 60 s
+big_ring_lidar_s2: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 4.38 max 6.24 m, 3 ms; wall 10 s
+big_ring_fusion_s2: finished at lap 3.00, 48 s; fusion error mean 0.04 max 0.18 m, 13 ms; wall 78 s
+big_ring_vision_s2: finished at lap 3.00, 48 s; vision error mean 0.07 max 0.31 m, 6 ms; wall 63 s
+four_leaf_clover_same_s1: finished at lap 3.00, 107 s; lidar error mean 5.92 max 30.03 m, 4 ms; fusion error mean 0.05 max 0.14 m, 11 ms; vision error mean 0.20 max 0.68 m, 7 ms; wall 192 s
+big_ring_stock_s2: STOPPED (code 1) at lap 1.31, 20 s; stock error mean 4.54 max 11.94 m, 4 ms; wall 9 s
+long_hall_same_s2: finished at lap 3.00, 89 s; lidar error mean 17.34 max 37.18 m, 3 ms; fusion error mean 0.42 max 0.95 m, 11 ms; vision error mean 0.88 max 2.65 m, 6 ms; wall 149 s
+copycat_switchbacks_lidar_s2: finished at lap 3.00, 113 s; lidar error mean 0.17 max 0.97 m, 3 ms; wall 36 s
+big_ring_same_s2: finished at lap 3.00, 48 s; lidar error mean 6.12 max 6.71 m, 3 ms; fusion error mean 0.04 max 0.14 m, 11 ms; vision error mean 0.12 max 0.32 m, 6 ms; wall 81 s
+copycat_switchbacks_stock_s2: finished at lap 3.00, 112 s; stock error mean 0.18 max 3.16 m, 4 ms; wall 32 s
+copycat_switchbacks_vision_s2: STOPPED (code 2) at lap 1.64, 63 s; vision error mean 0.18 max 0.83 m, 7 ms; wall 84 s
+snake_lidar_s2: finished at lap 3.00, 117 s; lidar error mean 0.04 max 0.12 m, 4 ms; wall 41 s
+copycat_switchbacks_fusion_s2: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.11 m, 10 ms; wall 153 s
+snake_stock_s2: finished at lap 3.00, 118 s; stock error mean 0.06 max 0.24 m, 4 ms; wall 33 s
+copycat_switchbacks_same_s2: finished at lap 3.00, 113 s; lidar error mean 0.21 max 1.06 m, 3 ms; fusion error mean 0.02 max 0.10 m, 10 ms; vision error mean 0.19 max 0.58 m, 7 ms; wall 194 s
+snake_vision_s2: finished at lap 3.00, 117 s; vision error mean 0.16 max 0.48 m, 6 ms; wall 151 s
+snake_fusion_s2: finished at lap 3.00, 118 s; fusion error mean 0.07 max 0.14 m, 10 ms; wall 161 s
+four_leaf_clover_lidar_s2: STOPPED (code 1) at lap 0.09, 3 s; lidar error mean 2.33 max 3.92 m, 3 ms; wall 9 s
+four_leaf_clover_stock_s2: STOPPED (code 1) at lap 0.34, 12 s; stock error mean 1.74 max 5.96 m, 5 ms; wall 7 s
+snake_same_s2: finished at lap 3.00, 117 s; lidar error mean 0.03 max 0.09 m, 3 ms; fusion error mean 0.07 max 0.18 m, 10 ms; vision error mean 0.10 max 0.28 m, 6 ms; wall 193 s
+long_hall_lidar_s3: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 8.18 max 17.05 m, 2 ms; wall 10 s
+four_leaf_clover_vision_s2: finished at lap 3.00, 107 s; vision error mean 0.18 max 0.63 m, 7 ms; wall 136 s
+four_leaf_clover_fusion_s2: finished at lap 3.00, 107 s; fusion error mean 0.08 max 0.27 m, 11 ms; wall 148 s
+long_hall_stock_s3: STOPPED (code 1) at lap 0.22, 6 s; stock error mean 3.62 max 4.56 m, 3 ms; wall 5 s
+long_hall_vision_s3: STOPPED (code 1) at lap 0.38, 16 s; vision error mean 0.74 max 0.95 m, 6 ms; wall 23 s
+big_ring_lidar_s3: STOPPED (code 1) at lap 0.34, 6 s; lidar error mean 1.02 max 1.24 m, 3 ms; wall 10 s
+four_leaf_clover_same_s2: finished at lap 3.00, 107 s; lidar error mean 2.02 max 3.83 m, 3 ms; fusion error mean 0.49 max 1.52 m, 11 ms; vision error mean 0.34 max 0.76 m, 7 ms; wall 182 s
+long_hall_fusion_s3: STOPPED (code 1) at lap 2.27, 68 s; fusion error mean 0.45 max 0.90 m, 11 ms; wall 92 s
+big_ring_stock_s3: STOPPED (code 1) at lap 0.33, 5 s; stock error mean 1.50 max 2.15 m, 4 ms; wall 5 s
+big_ring_fusion_s3: finished at lap 3.00, 48 s; fusion error mean 0.04 max 0.16 m, 12 ms; wall 68 s
+big_ring_vision_s3: finished at lap 3.00, 48 s; vision error mean 0.12 max 0.31 m, 6 ms; wall 63 s
+copycat_switchbacks_lidar_s3: STOPPED (code 1) at lap 1.78, 69 s; lidar error mean 0.15 max 1.08 m, 4 ms; wall 26 s
+long_hall_same_s3: finished at lap 3.00, 89 s; lidar error mean 20.90 max 46.36 m, 3 ms; fusion error mean 0.46 max 1.06 m, 11 ms; vision error mean 0.75 max 1.77 m, 6 ms; wall 152 s
+big_ring_same_s3: finished at lap 3.00, 48 s; lidar error mean 0.80 max 0.97 m, 3 ms; fusion error mean 0.14 max 0.33 m, 12 ms; vision error mean 0.13 max 0.32 m, 6 ms; wall 85 s
+copycat_switchbacks_stock_s3: finished at lap 3.00, 112 s; stock error mean 0.28 max 9.59 m, 4 ms; wall 34 s
+copycat_switchbacks_vision_s3: STOPPED (code 2) at lap 1.04, 39 s; vision error mean 0.20 max 0.80 m, 7 ms; wall 52 s
+snake_lidar_s3: finished at lap 3.00, 118 s; lidar error mean 0.08 max 0.45 m, 4 ms; wall 39 s
+copycat_switchbacks_fusion_s3: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.16 m, 11 ms; wall 158 s
+snake_stock_s3: finished at lap 3.00, 118 s; stock error mean 0.10 max 0.64 m, 4 ms; wall 32 s
+copycat_switchbacks_same_s3: finished at lap 3.00, 113 s; lidar error mean 0.20 max 1.09 m, 3 ms; fusion error mean 0.01 max 0.09 m, 10 ms; vision error mean 0.19 max 0.46 m, 7 ms; wall 197 s
+snake_fusion_s3: finished at lap 3.00, 118 s; fusion error mean 0.06 max 0.30 m, 10 ms; wall 166 s
+four_leaf_clover_lidar_s3: STOPPED (code 1) at lap 0.38, 14 s; lidar error mean 0.51 max 0.76 m, 3 ms; wall 12 s
+snake_vision_s3: finished at lap 3.00, 117 s; vision error mean 0.16 max 0.40 m, 6 ms; wall 152 s
+four_leaf_clover_stock_s3: STOPPED (code 1) at lap 0.34, 12 s; stock error mean 2.10 max 5.38 m, 4 ms; wall 7 s
+snake_same_s3: finished at lap 3.00, 117 s; lidar error mean 0.08 max 0.34 m, 4 ms; fusion error mean 0.05 max 0.19 m, 10 ms; vision error mean 0.19 max 0.59 m, 7 ms; wall 225 s
+four_leaf_clover_fusion_s3: finished at lap 3.00, 107 s; fusion error mean 0.11 max 0.41 m, 13 ms; wall 197 s
+four_leaf_clover_vision_s3: finished at lap 3.00, 107 s; vision error mean 0.16 max 0.53 m, 8 ms; wall 203 s
+long_hall_lidar_s4: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 5.22 max 6.95 m, 3 ms; wall 28 s
+long_hall_vision_s4: STOPPED (code 1) at lap 0.23, 7 s; vision error mean 0.60 max 0.98 m, 6 ms; wall 12 s
+long_hall_stock_s4: STOPPED (code 1) at lap 0.73, 21 s; stock error mean 5.36 max 15.91 m, 5 ms; wall 10 s
+four_leaf_clover_same_s3: finished at lap 3.00, 107 s; lidar error mean 0.66 max 1.60 m, 6 ms; fusion error mean 0.14 max 0.34 m, 20 ms; vision error mean 0.21 max 0.51 m, 12 ms; wall 305 s
+big_ring_lidar_s4: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 4.65 max 6.66 m, 3 ms; wall 26 s
+long_hall_fusion_s4: STOPPED (code 1) at lap 2.28, 68 s; fusion error mean 0.43 max 0.81 m, 15 ms; wall 129 s
+big_ring_stock_s4: finished at lap 3.00, 48 s; stock error mean 0.14 max 0.62 m, 5 ms; wall 19 s
+big_ring_vision_s4: finished at lap 3.00, 48 s; vision error mean 0.09 max 0.20 m, 6 ms; wall 65 s
+big_ring_fusion_s4: finished at lap 3.00, 48 s; fusion error mean 0.09 max 0.22 m, 12 ms; wall 71 s
+copycat_switchbacks_lidar_s4: STOPPED (code 1) at lap 1.77, 69 s; lidar error mean 0.17 max 1.20 m, 3 ms; wall 26 s
+long_hall_same_s4: finished at lap 3.00, 89 s; lidar error mean 19.83 max 45.24 m, 3 ms; fusion error mean 0.45 max 0.91 m, 12 ms; vision error mean 0.83 max 2.07 m, 7 ms; wall 189 s
+big_ring_same_s4: finished at lap 3.00, 48 s; lidar error mean 6.46 max 7.19 m, 3 ms; fusion error mean 0.06 max 0.15 m, 11 ms; vision error mean 0.09 max 0.17 m, 6 ms; wall 84 s
+copycat_switchbacks_stock_s4: finished at lap 3.00, 113 s; stock error mean 0.08 max 1.15 m, 4 ms; wall 31 s
+snake_lidar_s4: finished at lap 3.00, 118 s; lidar error mean 0.05 max 0.20 m, 3 ms; wall 39 s
+copycat_switchbacks_fusion_s4: finished at lap 3.00, 113 s; fusion error mean 0.01 max 0.09 m, 10 ms; wall 162 s
+copycat_switchbacks_vision_s4: finished at lap 3.00, 113 s; vision error mean 0.18 max 0.47 m, 7 ms; wall 168 s
+snake_stock_s4: finished at lap 3.00, 121 s; stock error mean 0.12 max 0.90 m, 3 ms; wall 32 s
+copycat_switchbacks_same_s4: finished at lap 3.00, 113 s; lidar error mean 0.23 max 1.25 m, 3 ms; fusion error mean 0.02 max 0.13 m, 10 ms; vision error mean 0.23 max 0.58 m, 7 ms; wall 220 s
+four_leaf_clover_lidar_s4: STOPPED (code 1) at lap 0.10, 4 s; lidar error mean 0.72 max 0.94 m, 3 ms; wall 10 s
+snake_fusion_s4: finished at lap 3.00, 118 s; fusion error mean 0.07 max 0.27 m, 10 ms; wall 190 s
+snake_vision_s4: finished at lap 3.00, 117 s; vision error mean 0.09 max 0.28 m, 6 ms; wall 154 s
+four_leaf_clover_stock_s4: STOPPED (code 1) at lap 0.82, 29 s; stock error mean 0.87 max 5.52 m, 4 ms; wall 11 s
+snake_same_s4: finished at lap 3.00, 117 s; lidar error mean 0.13 max 0.91 m, 3 ms; fusion error mean 0.06 max 0.21 m, 10 ms; vision error mean 0.14 max 0.47 m, 6 ms; wall 202 s
+four_leaf_clover_vision_s4: finished at lap 3.00, 107 s; vision error mean 0.18 max 0.37 m, 7 ms; wall 142 s
+long_hall_lidar_s5: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 8.08 max 16.67 m, 2 ms; wall 9 s
+four_leaf_clover_fusion_s4: finished at lap 3.00, 107 s; fusion error mean 0.09 max 0.28 m, 11 ms; wall 156 s
+long_hall_stock_s5: STOPPED (code 1) at lap 0.23, 6 s; stock error mean 2.41 max 3.79 m, 3 ms; wall 5 s
+long_hall_vision_s5: STOPPED (code 2) at lap 0.53, 20 s; vision error mean 0.68 max 0.95 m, 6 ms; wall 27 s
+long_hall_fusion_s5: STOPPED (code 1) at lap 1.25, 37 s; fusion error mean 0.44 max 0.88 m, 11 ms; wall 50 s
+big_ring_lidar_s5: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 5.38 max 8.95 m, 4 ms; wall 9 s
+four_leaf_clover_same_s4: finished at lap 3.00, 107 s; lidar error mean 1.10 max 2.19 m, 3 ms; fusion error mean 0.04 max 0.15 m, 11 ms; vision error mean 0.15 max 0.39 m, 7 ms; wall 185 s
+big_ring_stock_s5: STOPPED (code 1) at lap 1.31, 20 s; stock error mean 3.92 max 9.35 m, 5 ms; wall 10 s
+big_ring_fusion_s5: finished at lap 3.00, 48 s; fusion error mean 0.05 max 0.19 m, 12 ms; wall 70 s
+big_ring_vision_s5: finished at lap 3.00, 48 s; vision error mean 0.11 max 0.26 m, 7 ms; wall 64 s
+long_hall_same_s5: finished at lap 3.00, 89 s; lidar error mean 18.48 max 39.59 m, 3 ms; fusion error mean 0.45 max 0.95 m, 11 ms; vision error mean 0.73 max 1.81 m, 6 ms; wall 157 s
+copycat_switchbacks_lidar_s5: finished at lap 3.00, 114 s; lidar error mean 0.17 max 1.12 m, 4 ms; wall 40 s
+big_ring_same_s5: finished at lap 3.00, 48 s; lidar error mean 9.80 max 12.28 m, 4 ms; fusion error mean 0.06 max 0.17 m, 13 ms; vision error mean 0.10 max 0.30 m, 7 ms; wall 89 s
+copycat_switchbacks_stock_s5: finished at lap 3.00, 113 s; stock error mean 0.04 max 0.59 m, 4 ms; wall 32 s
+snake_lidar_s5: finished at lap 3.00, 117 s; lidar error mean 0.04 max 0.15 m, 3 ms; wall 38 s
+copycat_switchbacks_fusion_s5: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.14 m, 11 ms; wall 173 s
+copycat_switchbacks_vision_s5: finished at lap 3.00, 113 s; vision error mean 0.19 max 0.53 m, 7 ms; wall 147 s
+snake_stock_s5: finished at lap 3.00, 118 s; stock error mean 0.06 max 0.27 m, 3 ms; wall 32 s
+copycat_switchbacks_same_s5: finished at lap 3.00, 113 s; lidar error mean 0.18 max 0.89 m, 3 ms; fusion error mean 0.01 max 0.10 m, 10 ms; vision error mean 0.18 max 0.49 m, 6 ms; wall 193 s
+four_leaf_clover_lidar_s5: STOPPED (code 1) at lap 0.09, 3 s; lidar error mean 2.52 max 5.08 m, 3 ms; wall 10 s
+snake_fusion_s5: finished at lap 3.00, 118 s; fusion error mean 0.04 max 0.11 m, 10 ms; wall 160 s
+snake_vision_s5: finished at lap 3.00, 117 s; vision error mean 0.16 max 0.48 m, 6 ms; wall 148 s
+four_leaf_clover_stock_s5: STOPPED (code 1) at lap 0.34, 12 s; stock error mean 1.52 max 4.07 m, 4 ms; wall 7 s
+snake_same_s5: finished at lap 3.00, 117 s; lidar error mean 0.06 max 0.28 m, 3 ms; fusion error mean 0.07 max 0.26 m, 10 ms; vision error mean 0.32 max 0.87 m, 6 ms; wall 198 s
+four_leaf_clover_fusion_s5: finished at lap 3.00, 107 s; fusion error mean 0.05 max 0.23 m, 11 ms; wall 153 s
+four_leaf_clover_vision_s5: finished at lap 3.00, 107 s; vision error mean 0.18 max 0.67 m, 7 ms; wall 141 s
+long_hall_lidar_s6: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 8.06 max 13.98 m, 2 ms; wall 9 s
+long_hall_stock_s6: STOPPED (code 1) at lap 0.22, 6 s; stock error mean 7.65 max 10.75 m, 3 ms; wall 5 s
+long_hall_vision_s6: STOPPED (code 1) at lap 0.24, 7 s; vision error mean 0.60 max 0.92 m, 6 ms; wall 12 s
+big_ring_lidar_s6: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 1.26 max 1.51 m, 3 ms; wall 10 s
+long_hall_fusion_s6: STOPPED (code 1) at lap 1.25, 37 s; fusion error mean 0.51 max 1.22 m, 10 ms; wall 49 s
+big_ring_stock_s6: STOPPED (code 1) at lap 1.31, 20 s; stock error mean 4.45 max 11.95 m, 6 ms; wall 10 s
+four_leaf_clover_same_s5: finished at lap 3.00, 107 s; lidar error mean 6.25 max 11.25 m, 3 ms; fusion error mean 0.36 max 1.17 m, 11 ms; vision error mean 0.12 max 0.63 m, 6 ms; wall 183 s
+big_ring_fusion_s6: finished at lap 3.00, 48 s; fusion error mean 0.04 max 0.23 m, 11 ms; wall 66 s
+copycat_switchbacks_lidar_s6: STOPPED (code 1) at lap 1.77, 69 s; lidar error mean 0.15 max 1.21 m, 3 ms; wall 24 s
+big_ring_vision_s6: finished at lap 3.00, 48 s; vision error mean 0.11 max 0.28 m, 6 ms; wall 59 s
+copycat_switchbacks_stock_s6: finished at lap 3.00, 113 s; stock error mean 0.02 max 0.55 m, 3 ms; wall 30 s
+snake_lidar_s6: finished at lap 3.00, 117 s; lidar error mean 0.03 max 0.11 m, 3 ms; wall 35 s
+copycat_switchbacks_fusion_s6: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.14 m, 10 ms; wall 148 s
+copycat_switchbacks_vision_s6: finished at lap 3.00, 113 s; vision error mean 0.23 max 0.75 m, 6 ms; wall 140 s
+four_leaf_clover_lidar_s6: STOPPED (code 1) at lap 0.56, 25 s; lidar error mean 1.16 max 5.84 m, 3 ms; wall 14 s
+snake_stock_s6: finished at lap 3.00, 118 s; stock error mean 0.08 max 0.41 m, 3 ms; wall 31 s
+snake_fusion_s6: finished at lap 3.00, 118 s; fusion error mean 0.06 max 0.23 m, 10 ms; wall 158 s
+snake_vision_s6: finished at lap 3.00, 117 s; vision error mean 0.14 max 0.36 m, 6 ms; wall 148 s
+four_leaf_clover_vision_s6: STOPPED (code 1) at lap 0.63, 23 s; vision error mean 0.27 max 0.64 m, 7 ms; wall 33 s
+four_leaf_clover_stock_s6: STOPPED (code 1) at lap 0.34, 12 s; stock error mean 1.87 max 5.32 m, 4 ms; wall 6 s
+long_hall_lidar_s7: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 7.88 max 16.45 m, 2 ms; wall 9 s
+long_hall_stock_s7: STOPPED (code 1) at lap 0.22, 6 s; stock error mean 4.77 max 7.66 m, 3 ms; wall 5 s
+long_hall_vision_s7: STOPPED (code 1) at lap 0.23, 7 s; vision error mean 0.58 max 0.92 m, 6 ms; wall 11 s
+big_ring_lidar_s7: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 1.78 max 2.20 m, 6 ms; wall 11 s
+long_hall_fusion_s7: STOPPED (code 1) at lap 1.25, 37 s; fusion error mean 0.44 max 0.92 m, 10 ms; wall 51 s
+big_ring_stock_s7: finished at lap 3.00, 48 s; stock error mean 1.09 max 11.95 m, 5 ms; wall 18 s
+four_leaf_clover_fusion_s6: finished at lap 3.00, 107 s; fusion error mean 0.05 max 0.19 m, 11 ms; wall 141 s
+big_ring_fusion_s7: finished at lap 3.00, 48 s; fusion error mean 0.08 max 0.24 m, 12 ms; wall 73 s
+big_ring_vision_s7: finished at lap 3.00, 48 s; vision error mean 0.10 max 0.23 m, 6 ms; wall 59 s
+copycat_switchbacks_lidar_s7: finished at lap 3.00, 115 s; lidar error mean 0.20 max 1.05 m, 4 ms; wall 35 s
+copycat_switchbacks_stock_s7: finished at lap 3.00, 113 s; stock error mean 0.05 max 0.70 m, 3 ms; wall 30 s
+snake_lidar_s7: finished at lap 3.00, 118 s; lidar error mean 0.06 max 0.22 m, 3 ms; wall 35 s
+copycat_switchbacks_fusion_s7: finished at lap 3.00, 113 s; fusion error mean 0.01 max 0.10 m, 10 ms; wall 147 s
+copycat_switchbacks_vision_s7: finished at lap 3.00, 113 s; vision error mean 0.17 max 0.50 m, 6 ms; wall 140 s
+four_leaf_clover_lidar_s7: STOPPED (code 2) at lap 0.20, 9 s; lidar error mean 0.51 max 1.94 m, 3 ms; wall 11 s
+snake_stock_s7: finished at lap 3.00, 118 s; stock error mean 0.05 max 0.19 m, 3 ms; wall 31 s
+snake_fusion_s7: finished at lap 3.00, 118 s; fusion error mean 0.11 max 0.64 m, 10 ms; wall 159 s
+snake_vision_s7: finished at lap 3.00, 117 s; vision error mean 0.13 max 0.40 m, 6 ms; wall 150 s
+four_leaf_clover_vision_s7: STOPPED (code 1) at lap 0.64, 23 s; vision error mean 0.22 max 0.59 m, 7 ms; wall 34 s
+four_leaf_clover_stock_s7: STOPPED (code 1) at lap 0.34, 12 s; stock error mean 2.13 max 5.32 m, 4 ms; wall 6 s
+long_hall_lidar_s8: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 8.10 max 16.95 m, 2 ms; wall 9 s
+long_hall_vision_s8: STOPPED (code 1) at lap 0.23, 7 s; vision error mean 0.61 max 1.00 m, 6 ms; wall 11 s
+long_hall_stock_s8: STOPPED (code 1) at lap 0.22, 6 s; stock error mean 4.00 max 5.36 m, 3 ms; wall 5 s
+big_ring_lidar_s8: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 2.93 max 4.03 m, 3 ms; wall 9 s
+long_hall_fusion_s8: STOPPED (code 1) at lap 1.24, 38 s; fusion error mean 0.62 max 1.36 m, 11 ms; wall 59 s
+big_ring_stock_s8: STOPPED (code 1) at lap 1.31, 21 s; stock error mean 0.47 max 2.13 m, 5 ms; wall 10 s
+four_leaf_clover_fusion_s7: finished at lap 3.00, 107 s; fusion error mean 0.03 max 0.28 m, 11 ms; wall 143 s
+big_ring_fusion_s8: finished at lap 3.00, 48 s; fusion error mean 0.05 max 0.18 m, 11 ms; wall 66 s
+big_ring_vision_s8: finished at lap 3.00, 48 s; vision error mean 0.11 max 0.27 m, 6 ms; wall 59 s
+copycat_switchbacks_lidar_s8: finished at lap 3.00, 114 s; lidar error mean 0.18 max 1.05 m, 3 ms; wall 35 s
+copycat_switchbacks_stock_s8: finished at lap 3.00, 113 s; stock error mean 0.05 max 0.63 m, 3 ms; wall 30 s
+snake_lidar_s8: finished at lap 3.00, 118 s; lidar error mean 0.05 max 0.34 m, 3 ms; wall 35 s
+copycat_switchbacks_fusion_s8: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.10 m, 10 ms; wall 160 s
+copycat_switchbacks_vision_s8: finished at lap 3.00, 113 s; vision error mean 0.21 max 0.46 m, 6 ms; wall 141 s
+four_leaf_clover_lidar_s8: STOPPED (code 1) at lap 0.35, 13 s; lidar error mean 0.65 max 1.14 m, 3 ms; wall 11 s
+snake_stock_s8: finished at lap 3.00, 117 s; stock error mean 0.04 max 0.09 m, 3 ms; wall 31 s
+snake_vision_s8: STOPPED (code 1) at lap 2.35, 93 s; vision error mean 0.25 max 0.78 m, 6 ms; wall 118 s
+snake_fusion_s8: finished at lap 3.00, 117 s; fusion error mean 0.04 max 0.14 m, 10 ms; wall 155 s
+four_leaf_clover_stock_s8: STOPPED (code 1) at lap 1.04, 39 s; stock error mean 0.79 max 5.53 m, 4 ms; wall 13 s
+long_hall_lidar_s9: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 5.33 max 7.34 m, 2 ms; wall 9 s
+four_leaf_clover_fusion_s8: STOPPED (code 1) at lap 1.34, 49 s; fusion error mean 0.22 max 0.75 m, 10 ms; wall 65 s
+long_hall_vision_s9: STOPPED (code 1) at lap 0.23, 7 s; vision error mean 0.84 max 1.40 m, 6 ms; wall 11 s
+long_hall_stock_s9: STOPPED (code 1) at lap 0.73, 21 s; stock error mean 2.21 max 9.72 m, 4 ms; wall 9 s
+big_ring_lidar_s9: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 2.32 max 2.92 m, 3 ms; wall 9 s
+long_hall_fusion_s9: STOPPED (code 1) at lap 1.76, 52 s; fusion error mean 0.40 max 0.93 m, 10 ms; wall 69 s
+four_leaf_clover_vision_s8: finished at lap 3.00, 108 s; vision error mean 0.22 max 0.79 m, 6 ms; wall 129 s
+big_ring_stock_s9: STOPPED (code 1) at lap 1.31, 20 s; stock error mean 4.07 max 11.92 m, 5 ms; wall 9 s
+big_ring_fusion_s9: finished at lap 3.00, 48 s; fusion error mean 0.09 max 0.25 m, 12 ms; wall 67 s
+big_ring_vision_s9: finished at lap 3.00, 48 s; vision error mean 0.13 max 0.34 m, 6 ms; wall 62 s
+copycat_switchbacks_lidar_s9: STOPPED (code 1) at lap 1.78, 69 s; lidar error mean 0.15 max 1.10 m, 3 ms; wall 25 s
+copycat_switchbacks_stock_s9: finished at lap 3.00, 113 s; stock error mean 0.03 max 0.62 m, 4 ms; wall 32 s
+snake_lidar_s9: finished at lap 3.00, 118 s; lidar error mean 0.07 max 0.34 m, 3 ms; wall 38 s
+copycat_switchbacks_fusion_s9: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.10 m, 11 ms; wall 168 s
+copycat_switchbacks_vision_s9: finished at lap 3.00, 113 s; vision error mean 0.17 max 0.57 m, 6 ms; wall 147 s
+four_leaf_clover_lidar_s9: STOPPED (code 1) at lap 0.10, 4 s; lidar error mean 0.66 max 0.88 m, 3 ms; wall 9 s
+snake_stock_s9: finished at lap 3.00, 118 s; stock error mean 0.05 max 0.31 m, 3 ms; wall 31 s
+snake_fusion_s9: finished at lap 3.00, 118 s; fusion error mean 0.07 max 0.34 m, 10 ms; wall 161 s
+snake_vision_s9: finished at lap 3.00, 117 s; vision error mean 0.18 max 0.42 m, 6 ms; wall 151 s
+long_hall_lidar_s10: STOPPED (code 1) at lap 0.23, 6 s; lidar error mean 8.74 max 17.68 m, 2 ms; wall 9 s
+four_leaf_clover_stock_s9: STOPPED (code 1) at lap 1.06, 38 s; stock error mean 0.72 max 5.59 m, 4 ms; wall 14 s
+long_hall_vision_s10: STOPPED (code 1) at lap 0.23, 7 s; vision error mean 0.63 max 1.06 m, 6 ms; wall 11 s
+long_hall_stock_s10: STOPPED (code 1) at lap 0.23, 7 s; stock error mean 4.27 max 6.02 m, 3 ms; wall 5 s
+big_ring_lidar_s10: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 1.92 max 2.41 m, 3 ms; wall 10 s
+four_leaf_clover_fusion_s9: finished at lap 3.00, 107 s; fusion error mean 0.20 max 0.68 m, 11 ms; wall 144 s
+four_leaf_clover_vision_s9: finished at lap 3.00, 107 s; vision error mean 0.21 max 0.46 m, 6 ms; wall 133 s
+long_hall_fusion_s10: STOPPED (code 1) at lap 2.26, 68 s; fusion error mean 0.47 max 1.16 m, 11 ms; wall 94 s
+big_ring_stock_s10: STOPPED (code 1) at lap 1.31, 20 s; stock error mean 2.96 max 7.56 m, 5 ms; wall 9 s
+copycat_switchbacks_lidar_s10: STOPPED (code 1) at lap 1.77, 70 s; lidar error mean 0.19 max 1.37 m, 3 ms; wall 24 s
+big_ring_fusion_s10: finished at lap 3.00, 48 s; fusion error mean 0.04 max 0.15 m, 11 ms; wall 64 s
+big_ring_vision_s10: finished at lap 3.00, 48 s; vision error mean 0.09 max 0.25 m, 6 ms; wall 58 s
+copycat_switchbacks_stock_s10: finished at lap 3.00, 113 s; stock error mean 0.05 max 0.66 m, 3 ms; wall 29 s
+snake_lidar_s10: finished at lap 3.00, 118 s; lidar error mean 0.07 max 0.25 m, 3 ms; wall 36 s
+copycat_switchbacks_fusion_s10: finished at lap 3.00, 113 s; fusion error mean 0.01 max 0.14 m, 10 ms; wall 148 s
+copycat_switchbacks_vision_s10: finished at lap 3.00, 112 s; vision error mean 0.19 max 0.44 m, 6 ms; wall 140 s
+four_leaf_clover_lidar_s10: STOPPED (code 1) at lap 0.10, 4 s; lidar error mean 0.74 max 0.96 m, 3 ms; wall 9 s
+snake_stock_s10: finished at lap 3.00, 118 s; stock error mean 0.07 max 0.33 m, 3 ms; wall 31 s
+snake_fusion_s10: finished at lap 3.00, 118 s; fusion error mean 0.07 max 0.51 m, 10 ms; wall 157 s
+four_leaf_clover_fusion_s10: STOPPED (code 1) at lap 0.87, 32 s; fusion error mean 0.24 max 0.67 m, 11 ms; wall 47 s
+four_leaf_clover_stock_s10: STOPPED (code 1) at lap 0.34, 12 s; stock error mean 1.93 max 4.66 m, 4 ms; wall 7 s
+snake_vision_s10: finished at lap 3.00, 127 s; vision error mean 0.31 max 0.84 m, 6 ms; wall 160 s
+long_hall_lidar_s1_noise30: STOPPED (code 1) at lap 0.20, 6 s; lidar error mean 7.53 max 14.42 m, 5 ms; wall 10 s
+long_hall_lidar_s1_range30: STOPPED (code 1) at lap 0.72, 21 s; lidar error mean 1.08 max 2.24 m, 3 ms; wall 14 s
+long_hall_fusion_s1_noise30: STOPPED (code 2) at lap 0.67, 23 s; fusion error mean 0.66 max 0.93 m, 11 ms; wall 34 s
+big_ring_lidar_s1_noise30: STOPPED (code 1) at lap 0.32, 5 s; lidar error mean 4.92 max 6.86 m, 3 ms; wall 10 s
+big_ring_lidar_s1_range30: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 3.09 max 4.21 m, 3 ms; wall 10 s
+four_leaf_clover_vision_s10: finished at lap 3.00, 107 s; vision error mean 0.29 max 0.79 m, 6 ms; wall 133 s
+big_ring_fusion_s1_noise30: STOPPED (code 1) at lap 1.32, 21 s; fusion error mean 0.54 max 1.18 m, 11 ms; wall 31 s
+copycat_switchbacks_lidar_s1_noise30: STOPPED (code 1) at lap 0.44, 17 s; lidar error mean 0.34 max 0.82 m, 3 ms; wall 12 s
+copycat_switchbacks_lidar_s1_range30: finished at lap 3.00, 113 s; lidar error mean 0.02 max 0.09 m, 3 ms; wall 35 s
+big_ring_fusion_s1_range30: finished at lap 3.00, 48 s; fusion error mean 0.09 max 0.25 m, 11 ms; wall 66 s
+long_hall_fusion_s1_range30: finished at lap 3.00, 89 s; fusion error mean 0.21 max 0.44 m, 10 ms; wall 120 s
+copycat_switchbacks_fusion_s1_noise30: STOPPED (code 1) at lap 0.67, 28 s; fusion error mean 0.38 max 0.86 m, 10 ms; wall 38 s
+snake_lidar_s1_noise30: STOPPED (code 1) at lap 0.41, 26 s; lidar error mean 0.62 max 1.08 m, 4 ms; wall 14 s
+snake_lidar_s1_range30: finished at lap 3.00, 118 s; lidar error mean 0.08 max 0.64 m, 3 ms; wall 36 s
+snake_fusion_s1_noise30: STOPPED (code 2) at lap 0.31, 20 s; fusion error mean 0.58 max 0.98 m, 10 ms; wall 27 s
+four_leaf_clover_lidar_s1_noise30: STOPPED (code 1) at lap 0.35, 13 s; lidar error mean 2.68 max 6.77 m, 4 ms; wall 11 s
+four_leaf_clover_lidar_s1_range30: STOPPED (code 1) at lap 0.17, 7 s; lidar error mean 0.45 max 0.78 m, 3 ms; wall 11 s
+four_leaf_clover_fusion_s1_noise30: STOPPED (code 2) at lap 0.64, 28 s; fusion error mean 0.40 max 0.99 m, 11 ms; wall 43 s
+copycat_switchbacks_fusion_s1_range30: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.09 m, 10 ms; wall 150 s
+long_hall_lidar_s2_noise30: STOPPED (code 1) at lap 0.23, 6 s; lidar error mean 4.85 max 6.88 m, 3 ms; wall 10 s
+four_leaf_clover_fusion_s1_range30: STOPPED (code 2) at lap 1.15, 42 s; fusion error mean 0.33 max 0.84 m, 11 ms; wall 63 s
+long_hall_lidar_s2_range30: STOPPED (code 1) at lap 0.72, 21 s; lidar error mean 1.11 max 2.27 m, 3 ms; wall 13 s
+snake_fusion_s1_range30: finished at lap 3.00, 118 s; fusion error mean 0.06 max 0.35 m, 10 ms; wall 160 s
+big_ring_lidar_s2_noise30: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 2.18 max 2.75 m, 3 ms; wall 10 s
+long_hall_fusion_s2_noise30: STOPPED (code 1) at lap 0.96, 30 s; fusion error mean 0.40 max 0.86 m, 12 ms; wall 46 s
+big_ring_lidar_s2_range30: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 4.38 max 6.24 m, 3 ms; wall 9 s
+copycat_switchbacks_lidar_s2_noise30: STOPPED (code 1) at lap 0.30, 11 s; lidar error mean 0.17 max 0.76 m, 4 ms; wall 11 s
+big_ring_fusion_s2_noise30: STOPPED (code 1) at lap 1.32, 21 s; fusion error mean 0.44 max 1.17 m, 12 ms; wall 31 s
+long_hall_fusion_s2_range30: finished at lap 3.00, 89 s; fusion error mean 0.23 max 0.51 m, 10 ms; wall 123 s
+copycat_switchbacks_lidar_s2_range30: finished at lap 3.00, 113 s; lidar error mean 0.02 max 0.09 m, 3 ms; wall 35 s
+big_ring_fusion_s2_range30: finished at lap 3.00, 48 s; fusion error mean 0.04 max 0.18 m, 12 ms; wall 68 s
+snake_lidar_s2_noise30: STOPPED (code 1) at lap 0.09, 4 s; lidar error mean 0.62 max 0.95 m, 3 ms; wall 9 s
+snake_lidar_s2_range30: finished at lap 3.00, 117 s; lidar error mean 0.06 max 0.16 m, 3 ms; wall 37 s
+snake_fusion_s2_noise30: STOPPED (code 1) at lap 0.26, 12 s; fusion error mean 0.35 max 0.77 m, 10 ms; wall 18 s
+four_leaf_clover_lidar_s2_noise30: STOPPED (code 1) at lap 0.37, 24 s; lidar error mean 2.38 max 4.82 m, 4 ms; wall 15 s
+four_leaf_clover_lidar_s2_range30: STOPPED (code 1) at lap 0.09, 3 s; lidar error mean 2.33 max 3.92 m, 3 ms; wall 9 s
+copycat_switchbacks_fusion_s2_noise30: finished at lap 3.00, 113 s; fusion error mean 0.07 max 0.34 m, 10 ms; wall 149 s
+four_leaf_clover_fusion_s2_noise30: STOPPED (code 1) at lap 0.34, 13 s; fusion error mean 0.31 max 0.86 m, 11 ms; wall 19 s
+copycat_switchbacks_fusion_s2_range30: finished at lap 3.00, 113 s; fusion error mean 0.01 max 0.02 m, 10 ms; wall 146 s
+long_hall_lidar_s3_noise30: STOPPED (code 1) at lap 0.22, 6 s; lidar error mean 5.58 max 7.24 m, 3 ms; wall 9 s
+long_hall_lidar_s3_range30: STOPPED (code 1) at lap 0.72, 21 s; lidar error mean 1.29 max 2.68 m, 3 ms; wall 13 s
+long_hall_fusion_s3_noise30: STOPPED (code 1) at lap 0.38, 12 s; fusion error mean 0.53 max 0.76 m, 11 ms; wall 19 s
+snake_fusion_s2_range30: finished at lap 3.00, 118 s; fusion error mean 0.06 max 0.28 m, 10 ms; wall 154 s
+big_ring_lidar_s3_noise30: STOPPED (code 1) at lap 0.33, 5 s; lidar error mean 3.91 max 4.97 m, 4 ms; wall 10 s
+big_ring_lidar_s3_range30: STOPPED (code 1) at lap 0.34, 6 s; lidar error mean 1.02 max 1.24 m, 3 ms; wall 10 s
+big_ring_fusion_s3_noise30: STOPPED (code 1) at lap 1.32, 21 s; fusion error mean 0.63 max 1.28 m, 12 ms; wall 31 s
+four_leaf_clover_fusion_s2_range30: finished at lap 3.00, 107 s; fusion error mean 0.08 max 0.27 m, 11 ms; wall 143 s
+copycat_switchbacks_lidar_s3_noise30: STOPPED (code 1) at lap 0.64, 25 s; lidar error mean 0.34 max 0.97 m, 4 ms; wall 15 s
+long_hall_fusion_s3_range30: finished at lap 3.00, 89 s; fusion error mean 0.30 max 0.66 m, 10 ms; wall 122 s
+copycat_switchbacks_lidar_s3_range30: finished at lap 3.00, 113 s; lidar error mean 0.01 max 0.03 m, 3 ms; wall 35 s
+big_ring_fusion_s3_range30: finished at lap 3.00, 48 s; fusion error mean 0.04 max 0.16 m, 11 ms; wall 67 s
+snake_lidar_s3_noise30: STOPPED (code 2) at lap 0.15, 11 s; lidar error mean 0.64 max 1.09 m, 3 ms; wall 11 s
+copycat_switchbacks_fusion_s3_noise30: STOPPED (code 1) at lap 0.67, 28 s; fusion error mean 0.36 max 0.85 m, 10 ms; wall 40 s
+snake_lidar_s3_range30: finished at lap 3.00, 118 s; lidar error mean 0.06 max 0.29 m, 3 ms; wall 39 s
+snake_fusion_s3_noise30: STOPPED (code 2) at lap 0.40, 21 s; fusion error mean 0.48 max 0.92 m, 10 ms; wall 31 s
+four_leaf_clover_lidar_s3_noise30: STOPPED (code 2) at lap 0.18, 8 s; lidar error mean 0.57 max 1.62 m, 4 ms; wall 10 s
+four_leaf_clover_lidar_s3_range30: STOPPED (code 1) at lap 0.38, 14 s; lidar error mean 0.51 max 0.76 m, 3 ms; wall 12 s
+four_leaf_clover_fusion_s3_noise30: STOPPED (code 1) at lap 0.41, 15 s; fusion error mean 0.20 max 0.70 m, 11 ms; wall 23 s
+copycat_switchbacks_fusion_s3_range30: finished at lap 3.00, 113 s; fusion error mean 0.01 max 0.05 m, 10 ms; wall 149 s
+snake_fusion_s3_range30: finished at lap 3.00, 117 s; fusion error mean 0.03 max 0.07 m, 10 ms; wall 150 s
+four_leaf_clover_fusion_s3_range30: finished at lap 3.00, 107 s; fusion error mean 0.11 max 0.41 m, 9 ms; wall 126 s
+long_hall_vision_s1_bend: STOPPED (code 2) at lap 0.39, 13 s; vision error mean 0.98 max 2.11 m, 7 ms; wall 22 s
+long_hall_fusion_s1_bend: STOPPED (code 1) at lap 0.48, 14 s; fusion error mean 0.63 max 0.99 m, 12 ms; wall 25 s
+big_ring_vision_s1_bend: finished at lap 3.00, 48 s; vision error mean 0.06 max 0.16 m, 7 ms; wall 71 s
+big_ring_fusion_s1_bend: finished at lap 3.00, 49 s; fusion error mean 0.06 max 0.21 m, 13 ms; wall 78 s
+copycat_switchbacks_vision_s1_bend: finished at lap 3.00, 113 s; vision error mean 0.21 max 0.53 m, 7 ms; wall 170 s
+copycat_switchbacks_fusion_s1_bend: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.12 m, 12 ms; wall 181 s
+snake_vision_s1_bend: finished at lap 3.00, 117 s; vision error mean 0.14 max 0.31 m, 7 ms; wall 172 s
+snake_fusion_s1_bend: finished at lap 3.00, 117 s; fusion error mean 0.05 max 0.13 m, 11 ms; wall 183 s
+long_hall_lidar_s2_bend: STOPPED (code 1) at lap 0.47, 13 s; lidar error mean 4.12 max 7.38 m, 3 ms; wall 13 s
+long_hall_fusion_s2_bend: STOPPED (code 1) at lap 0.48, 14 s; fusion error mean 0.55 max 0.93 m, 12 ms; wall 30 s
+long_hall_vision_s2_bend: STOPPED (code 2) at lap 0.36, 12 s; vision error mean 0.57 max 1.17 m, 7 ms; wall 19 s
+big_ring_lidar_s2_bend: finished at lap 3.00, 49 s; lidar error mean 0.08 max 0.28 m, 4 ms; wall 22 s
+four_leaf_clover_vision_s1_bend: finished at lap 3.00, 107 s; vision error mean 0.09 max 0.30 m, 7 ms; wall 145 s
+four_leaf_clover_fusion_s1_bend: finished at lap 3.00, 112 s; fusion error mean 0.18 max 0.94 m, 12 ms; wall 165 s
+copycat_switchbacks_lidar_s2_bend: STOPPED (code 1) at lap 0.60, 22 s; lidar error mean 0.24 max 1.05 m, 3 ms; wall 14 s
+big_ring_fusion_s2_bend: finished at lap 3.00, 49 s; fusion error mean 0.07 max 0.18 m, 13 ms; wall 72 s
+big_ring_vision_s2_bend: finished at lap 3.00, 49 s; vision error mean 0.16 max 0.42 m, 7 ms; wall 65 s
+copycat_switchbacks_vision_s2_bend: STOPPED (code 2) at lap 0.73, 28 s; vision error mean 0.36 max 0.99 m, 7 ms; wall 40 s
+snake_lidar_s2_bend: finished at lap 3.00, 117 s; lidar error mean 0.06 max 0.26 m, 4 ms; wall 41 s
+four_leaf_clover_lidar_s2_bend: STOPPED (code 1) at lap 0.68, 30 s; lidar error mean 1.19 max 5.47 m, 4 ms; wall 19 s
+copycat_switchbacks_fusion_s2_bend: finished at lap 3.00, 113 s; fusion error mean 0.03 max 0.11 m, 12 ms; wall 178 s
+snake_fusion_s2_bend: finished at lap 3.00, 117 s; fusion error mean 0.08 max 0.53 m, 12 ms; wall 190 s
+snake_vision_s2_bend: finished at lap 3.00, 117 s; vision error mean 0.22 max 0.51 m, 8 ms; wall 180 s
+long_hall_lidar_s3_bend: STOPPED (code 1) at lap 0.47, 13 s; lidar error mean 4.83 max 8.66 m, 3 ms; wall 13 s
+long_hall_fusion_s3_bend: STOPPED (code 1) at lap 0.47, 13 s; fusion error mean 0.92 max 1.40 m, 14 ms; wall 24 s
+long_hall_vision_s3_bend: STOPPED (code 1) at lap 0.28, 8 s; vision error mean 0.93 max 2.14 m, 7 ms; wall 16 s
+four_leaf_clover_fusion_s2_bend: finished at lap 3.00, 107 s; fusion error mean 0.07 max 0.32 m, 14 ms; wall 179 s
+big_ring_lidar_s3_bend: finished at lap 3.00, 49 s; lidar error mean 0.12 max 0.32 m, 4 ms; wall 24 s
+four_leaf_clover_vision_s2_bend: finished at lap 3.00, 107 s; vision error mean 0.13 max 0.32 m, 8 ms; wall 152 s
+copycat_switchbacks_lidar_s3_bend: STOPPED (code 1) at lap 0.60, 22 s; lidar error mean 0.25 max 1.12 m, 3 ms; wall 14 s
+big_ring_vision_s3_bend: finished at lap 3.00, 49 s; vision error mean 0.05 max 0.17 m, 7 ms; wall 67 s
+big_ring_fusion_s3_bend: finished at lap 3.00, 49 s; fusion error mean 0.06 max 0.19 m, 14 ms; wall 83 s
+copycat_switchbacks_vision_s3_bend: STOPPED (code 1) at lap 0.83, 33 s; vision error mean 0.51 max 1.00 m, 7 ms; wall 49 s
+snake_lidar_s3_bend: finished at lap 3.00, 117 s; lidar error mean 0.07 max 0.51 m, 4 ms; wall 41 s
+four_leaf_clover_lidar_s3_bend: STOPPED (code 2) at lap 0.56, 26 s; lidar error mean 0.63 max 2.99 m, 4 ms; wall 17 s
+copycat_switchbacks_fusion_s3_bend: finished at lap 3.00, 113 s; fusion error mean 0.03 max 0.13 m, 11 ms; wall 167 s
+snake_fusion_s3_bend: finished at lap 3.00, 117 s; fusion error mean 0.08 max 0.25 m, 11 ms; wall 170 s
+snake_vision_s3_bend: finished at lap 3.00, 117 s; vision error mean 0.25 max 0.63 m, 7 ms; wall 158 s
+long_hall_lidar_s4_bend: STOPPED (code 1) at lap 0.47, 13 s; lidar error mean 4.80 max 8.61 m, 3 ms; wall 12 s
+long_hall_vision_s4_bend: STOPPED (code 1) at lap 0.26, 8 s; vision error mean 0.65 max 1.19 m, 7 ms; wall 15 s
+long_hall_fusion_s4_bend: STOPPED (code 1) at lap 0.48, 14 s; fusion error mean 0.58 max 0.94 m, 13 ms; wall 25 s
+four_leaf_clover_fusion_s3_bend: finished at lap 3.00, 107 s; fusion error mean 0.10 max 0.59 m, 12 ms; wall 161 s
+big_ring_lidar_s4_bend: finished at lap 3.00, 48 s; lidar error mean 0.06 max 0.17 m, 4 ms; wall 25 s
+four_leaf_clover_vision_s3_bend: finished at lap 3.00, 107 s; vision error mean 0.15 max 0.73 m, 7 ms; wall 145 s
+copycat_switchbacks_lidar_s4_bend: STOPPED (code 1) at lap 0.60, 22 s; lidar error mean 0.24 max 1.10 m, 4 ms; wall 16 s
+big_ring_vision_s4_bend: finished at lap 3.00, 49 s; vision error mean 0.06 max 0.18 m, 7 ms; wall 71 s
+big_ring_fusion_s4_bend: finished at lap 3.00, 48 s; fusion error mean 0.07 max 0.21 m, 15 ms; wall 87 s
+copycat_switchbacks_vision_s4_bend: STOPPED (code 1) at lap 0.64, 28 s; vision error mean 0.36 max 1.07 m, 7 ms; wall 42 s
+snake_lidar_s4_bend: finished at lap 3.00, 117 s; lidar error mean 0.06 max 0.43 m, 6 ms; wall 57 s
+four_leaf_clover_lidar_s4_bend: finished at lap 3.00, 107 s; lidar error mean 0.11 max 0.39 m, 4 ms; wall 37 s
+copycat_switchbacks_fusion_s4_bend: finished at lap 3.00, 113 s; fusion error mean 0.03 max 0.13 m, 13 ms; wall 188 s
+snake_fusion_s4_bend: finished at lap 3.00, 117 s; fusion error mean 0.06 max 0.19 m, 11 ms; wall 184 s
+snake_vision_s4_bend: finished at lap 3.00, 116 s; vision error mean 0.16 max 0.34 m, 7 ms; wall 158 s
+long_hall_lidar_s5_bend: STOPPED (code 1) at lap 0.47, 13 s; lidar error mean 4.16 max 7.46 m, 3 ms; wall 11 s
+long_hall_fusion_s5_bend: STOPPED (code 1) at lap 0.48, 14 s; fusion error mean 0.64 max 1.00 m, 11 ms; wall 21 s
+long_hall_vision_s5_bend: STOPPED (code 2) at lap 0.31, 10 s; vision error mean 0.71 max 1.72 m, 6 ms; wall 16 s
+four_leaf_clover_fusion_s4_bend: finished at lap 3.00, 107 s; fusion error mean 0.05 max 0.25 m, 11 ms; wall 144 s
+big_ring_lidar_s5_bend: finished at lap 3.00, 49 s; lidar error mean 0.07 max 0.26 m, 3 ms; wall 21 s
+four_leaf_clover_vision_s4_bend: finished at lap 3.00, 107 s; vision error mean 0.11 max 0.36 m, 7 ms; wall 132 s
+copycat_switchbacks_lidar_s5_bend: STOPPED (code 1) at lap 0.60, 22 s; lidar error mean 0.23 max 1.05 m, 3 ms; wall 13 s
+big_ring_fusion_s5_bend: finished at lap 3.00, 49 s; fusion error mean 0.05 max 0.18 m, 12 ms; wall 74 s
+big_ring_vision_s5_bend: finished at lap 3.00, 49 s; vision error mean 0.08 max 0.27 m, 6 ms; wall 60 s
+snake_lidar_s5_bend: finished at lap 3.00, 117 s; lidar error mean 0.06 max 0.40 m, 3 ms; wall 36 s
+copycat_switchbacks_fusion_s5_bend: finished at lap 3.00, 113 s; fusion error mean 0.02 max 0.12 m, 10 ms; wall 154 s
+copycat_switchbacks_vision_s5_bend: finished at lap 3.00, 116 s; vision error mean 0.29 max 0.81 m, 7 ms; wall 150 s
+four_leaf_clover_lidar_s5_bend: STOPPED (code 1) at lap 0.94, 42 s; lidar error mean 0.74 max 2.40 m, 4 ms; wall 20 s
+snake_fusion_s5_bend: finished at lap 3.00, 117 s; fusion error mean 0.04 max 0.12 m, 10 ms; wall 163 s
+four_leaf_clover_vision_s5_bend: STOPPED (code 2) at lap 0.79, 33 s; vision error mean 0.46 max 1.22 m, 7 ms; wall 46 s
+snake_vision_s5_bend: finished at lap 3.00, 117 s; vision error mean 0.09 max 0.23 m, 7 ms; wall 154 s
+four_leaf_clover_fusion_s5_bend: finished at lap 3.00, 107 s; fusion error mean 0.05 max 0.26 m, 10 ms; wall 130 s

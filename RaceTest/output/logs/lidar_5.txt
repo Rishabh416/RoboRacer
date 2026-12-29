@@ -1,0 +1,1 @@
+race_track_lidar_3ms_n10_s5: ENDED EARLY, code 1 after 0.26 laps, 8.3 s, error mean 2.392 max 4.491 m, loops 0, lost 0 scans, SLAM 6 ms median 17 max, wall 56 s

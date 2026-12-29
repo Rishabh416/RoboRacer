@@ -1,0 +1,144 @@
+schema_version = 1
+id = "copycat_switchbacks"
+version = "1.0.0"
+display_name = "Copycat switchbacks"
+description = ""
+license = ""
+tags = ["imported", "real_world", "flat", "scanned", "custom"]
+
+[coordinate]
+handedness = "right"
+up_axis = "+z"
+forward_axis = "+x"
+quaternion_order = "wxyz"
+grid_origin = "lower_left"
+row_axis = "+y"
+column_axis = "+x"
+length_unit = "m"
+
+[bounds]
+x = [-1.4, 16.96]
+y = [-1.3657, 10.7943]
+z = [0.0, 0.30000001192092896]
+
+[grid]
+shape = [305, 460]
+
+[generator]
+kind = "assets"
+browser_grid_stride = 2
+
+[assets]
+heightfield = "heightfield.npy"
+albedo = "albedo.npy"
+surface_labels = "surface_labels.npy"
+reference_line = "reference_line.npz"
+
+[start_gate]
+name = "start_finish"
+reference_fraction = 0.0
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_1"
+reference_fraction = 0.111111
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_2"
+reference_fraction = 0.222222
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_3"
+reference_fraction = 0.333333
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_4"
+reference_fraction = 0.444444
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_5"
+reference_fraction = 0.555556
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_6"
+reference_fraction = 0.666667
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_7"
+reference_fraction = 0.777778
+half_width = 1.1
+half_height = 1.0
+
+[[checkpoints]]
+name = "sector_8"
+reference_fraction = 0.888889
+half_width = 1.1
+half_height = 1.0
+
+[[spawns]]
+name = "grid"
+reference_fraction = 0.014769
+clearance = 0.12
+
+[[surfaces]]
+id = 0
+name = "track"
+traction_scale = 1.0
+rolling_resistance = 0.015
+off_track = false
+color_rgb = [230, 196, 64]
+
+[[surfaces]]
+id = 1
+name = "ground"
+traction_scale = 0.95
+rolling_resistance = 0.02
+off_track = true
+color_rgb = [150, 150, 155]
+
+[[surfaces]]
+id = 2
+name = "steep_ground"
+traction_scale = 0.9
+rolling_resistance = 0.02
+off_track = true
+color_rgb = [205, 90, 60]
+
+[[surfaces]]
+id = 3
+name = "grass"
+traction_scale = 0.4
+rolling_resistance = 0.12
+off_track = true
+color_rgb = [70, 130, 60]
+
+[[surfaces]]
+id = 4
+name = "unscanned"
+traction_scale = 0.5
+rolling_resistance = 0.1
+off_track = true
+color_rgb = [40, 40, 48]
+
+[browser]
+albedo_texture = "albedo.png"
+
+[hashes]
+"albedo" = "80f50b40d5cc170bc5174c54f4cceb38dc85cd5183d60fdacabea5b032860bce"
+"browser.albedo_texture" = "cc6875b858f74af4b6112a2b4bca1ae26851ce048a790fa69e54016c0b858f54"
+"heightfield" = "aaccd826088ea48b7a28300d63e9ea35ef40134c22c88c4b00b7c9d45d282918"
+"reference_line" = "724268268c7e7c37f52f13fd409afaaaaffac2eb7ea134cff17d27caa07f2d4e"
+"surface_labels" = "e00d8baa660e80fcce7aca71fffa4a9f4a98dadd67c8034dc438dd4ca8b843b8"
